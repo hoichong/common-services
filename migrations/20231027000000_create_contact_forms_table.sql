@@ -1,6 +1,6 @@
 -- Add migration for creating contact_forms table
 CREATE TABLE IF NOT EXISTS contact_forms (
-    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    id INTEGER PRIMARY KEY,
     name TEXT NOT NULL,
     email TEXT NOT NULL,
     message TEXT NOT NULL,
